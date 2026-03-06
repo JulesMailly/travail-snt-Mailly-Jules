@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+h1 {
+    background-color: lightyellow;
+    animation: clignote 1s infinite;
+}
+
+h2 {
+    color: blue;
+    font-weight: bold;
+}
+
+.p1 {
+    color: rgb(184, 0, 0);
+}
+
+.p2 {
+    color: rgb(184, 0, 0);
+}
+
+.p3 {
+    color: rgb(184, 0, 0);
+}
+
+a {
+    font-size: 20px;
+}
+
+/* Animation du titre */
+@keyframes clignote {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
